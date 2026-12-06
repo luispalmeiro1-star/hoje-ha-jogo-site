@@ -48,7 +48,7 @@ O problema n.º 1 não é técnico: **quem cria um jogo não traz o grupo**. Só
 ### 🔴 Crítico
 | O que mudar | Porquê | Impacto |
 |---|---|---|
-| **Erros silenciosos.** Há 25 sítios onde um erro é ignorado sem aviso e ~160 gravações na base de dados, das quais só ~40 verificam se correu bem. | Quando falha (rede fraca no pavilhão), o jogador acha que confirmou e não confirmou. | Menos "eu disse que ia e não aparece". |
+| ~~**Erros silenciosos.**~~ **Verificado em 06/12: menos grave do que parecia.** Os 25 "erros ignorados" são inofensivos (preferências do browser, partilha cancelada). Confirmar presença, adicionar convidado e trocar lugares já avisam e voltam atrás se falhar. Corrigido: remover convidado. Falta: o fecho manual do jogo (8 gravações seguidas sem verificação) → resolve-se com o ponto "Fecho do jogo só no servidor". | — | — |
 
 ### 🟡 Melhoria importante
 | O que mudar | Porquê | Impacto |
